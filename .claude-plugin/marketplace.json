@@ -1,0 +1,5 @@
+{
+  "name": "onbellek-sayaci",
+  "owner": { "name": "Stalogic" },
+  "plugins": [{ "name": "onbellek-sayaci", "source": "./" }]
+}
